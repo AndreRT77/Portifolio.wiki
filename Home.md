@@ -91,7 +91,7 @@ André Roberto Tavares
 | :---: | :---: | :---: | :---: |
 | Atrasos na entrega | Alta | Alta | Organização correta ou aumentar o prazo |
 
-###Entregáveis
+### Entregáveis
 | Item | Componentes | Descrição |
 | :---: | :---: | :---: |
 | Documentação | Protótipo, Descrição, documentação, e etc | Protótipo: Visão inicial de como o projeto deveria ficar, descrição de tudo do projeto,  e etc|
