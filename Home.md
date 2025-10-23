@@ -78,7 +78,7 @@ André Roberto Tavares
 ### Marcos
 | Marcos | Previsão |
 | :---: | :---: |
-| Criação da documentação (TAP) | 23/10/2025 |
+| Criação da documentação | 23/10/2025 |
 | Html modelado (Estrutura) | 24/10/2025 |
 | CSS pronto (Estilização) | 24/10/2025 |
 | Javascript pronto (Script) | 27/10/2025 |
