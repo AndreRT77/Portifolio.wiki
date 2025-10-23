@@ -82,9 +82,9 @@ André Roberto Tavares
 | Html modelado (Estrutura) | 24/10/2025 |
 | CSS pronto (Estilização) | 24/10/2025 |
 | Javascript pronto (Script) | 27/10/2025 |
-| Ajustes finais (Responsividade, JS) | 27/11/2025 |
-| Testes (Funcionais e de Usabilidade) | 27/11/2025 |
-| Postagem (Deploy no GitHub Pages) | 28/11/2025 |
+| Ajustes finais (Responsividade, JS) | 27/10/2025 |
+| Testes (Funcionais e de Usabilidade) | 27/10/2025 |
+| Postagem (Deploy no GitHub Pages) | 28/10/2025 |
 
 ### Riscos
 | Risco Identificado | Probabilidade | Impacto | Mitigação |
